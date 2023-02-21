@@ -1,5 +1,5 @@
 ## About
-Welcome to the MOOgiware wiki!
+Welcome to the MOOgiwara wiki!
 
 This wiki serves to hold our technical articles, like detailed patch notes 
 for every (pre-)release.  
