@@ -26,7 +26,9 @@ Follow these steps in order to install MongoDB in the exact same configuration a
     Set-Alias mongod "$mongoDirectory\mongod.exe"
     ```
 9. Save the file, close and reopen an Administrative PowerShell
-10. Use the command `mongod -h`, and you should see a help text in PowerShell
+10. Create a folder for the contents of your databases
+    * Default data location for the DB is at `C:\data\db`, so just create this folder if you don't have any preferences
+11. Use the command `mongod -h`, and you should see a help text in PowerShell
     * You may now start the DB by doing `mongod` in PowerShell
     * Default data location for the DB is at `C:\data\db`
     * You may change this behaviour by creating a folder for where you'd like the data to be, then add the followibng flag to `mongod` for the first run:
