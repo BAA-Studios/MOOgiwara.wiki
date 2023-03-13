@@ -16,7 +16,7 @@ MOOgiwara is mainly targeting (and hence prioritising) the NA card sets. This is
 
 ## Team
 MOOgiwara is developed by *BAA Studios*: a small team of independent developers and artists.  
-For those looking to support this or any of our other projects, we may be setting up avenues for donation in the future, so do keep a lookout!
+For those looking to support this or any of our other projects, we have a [ko-fi](https://ko-fi.com/baastudios) you can contribute to!
 
 | **Team Member** | **Project Role** |
 | :--- | :--- |
